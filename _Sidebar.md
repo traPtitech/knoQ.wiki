@@ -1,3 +1,5 @@
 * [[home]]
   * [[definition]]
+    * [[Event]]
+    * [[Room]]
   * [[architecture]]
