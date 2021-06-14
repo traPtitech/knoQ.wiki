@@ -18,7 +18,7 @@ knoQの第一目的は、サークル内で開催されるイベントを管理�
 
 ## wikiの構成
 
-- architechture: コードの設計について
+- architecture: コードの設計について
 
 - definition: knoQの定義。やや実装に依存するところも含まれる。
 
