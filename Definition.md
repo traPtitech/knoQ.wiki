@@ -13,7 +13,7 @@ knoQは`traP`と`OSS`の2つのバージョンを扱う予定である。traPは
 
 ## relation
 ### 簡略図
-[[images/relation_simple.png|alt=schema]]
+[[images/relation_simple.jpg|alt=schema]]
 
 ### スキーマ図
 [[images/information_schema.png|alt=schema]]
